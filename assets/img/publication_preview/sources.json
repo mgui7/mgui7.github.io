@@ -44,5 +44,10 @@
     "source": "https://arxiv.org/html/2407.00783v1/figure/SSDM_Hierarchy.png",
     "figure": 5,
     "processing": "Resized to fit 1400 x 1400; JPEG quality 90; no cropping."
+  },
+  "artfm-method.jpg": {
+    "paper": "ma2025artfm",
+    "source": "https://compvis.github.io/Art-fm/static/images/artflow.jpg",
+    "processing": "Resized to fit 1400 x 1400; JPEG quality 90; no cropping."
   }
 }

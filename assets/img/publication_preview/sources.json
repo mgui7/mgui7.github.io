@@ -38,5 +38,11 @@
     "paper": "fuest2026diffusion",
     "source": "https://arxiv.org/html/2407.00783v1/figure/IntroFigure.png",
     "processing": "Resized to fit 1400 x 1400; JPEG quality 90; no cropping."
+  },
+  "survey-fig5.jpg": {
+    "paper": "fuest2026diffusion",
+    "source": "https://arxiv.org/html/2407.00783v1/figure/SSDM_Hierarchy.png",
+    "figure": 5,
+    "processing": "Resized to fit 1400 x 1400; JPEG quality 90; no cropping."
   }
 }

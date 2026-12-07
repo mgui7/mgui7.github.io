@@ -1,2 +1,5 @@
 linkedin.com
 reddit.com
+
+# Google Scholar blocks automated CI requests for this valid profile.
+^https://scholar\.google\.com/citations\?user=Uiv6gU8AAAAJ$
